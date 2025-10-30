@@ -1,0 +1,1 @@
+document.getElementById("name").textContent = "My name is Ngan";
