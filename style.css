@@ -1,4 +1,208 @@
-span {
-  color: blue;
-  font-weight: bold;
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+html{
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+body{
+  background-color: #f9e7e5;
+}
+/* --- PHẦN 1: HELLO --- */
+
+.hello {
+  height: 100vh;
+  background: linear-gradient(135deg,#f8b9d4, #e7c8f9, #e7e1ae );
+  background-size: 300% 300%;
+  border-radius: 15px;
+  animation: gradientMove 10s ease infinite;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  font-family: 'Abril Fatface', sans-serif;
+  color: white;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hello h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  word-spacing: 2px;
+}
+
+.hello h1 span {
+  display: block;
+}
+
+.hello p {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  opacity: 0.9;
+}
+.hello #date {
+  margin-bottom: 200px;
+}
+.me-btn {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.8rem 2.5rem;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50px;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+.me-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* -- PHẦN 2: TRANG CHI TIẾT -- */
+
+.section-two {
+  min-height: 100vh;
+  padding-bottom: 50px;
+  background-color: #f9e7e5;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+  padding: 18px;
+  background-color: #f8b9d4;
+  border-radius: 20px;
+}
+
+.info a {
+  color: #fff;
+  font-family: "Black Han Sans", sans-serif;
+  text-decoration: none;
+  padding: 8px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  -webkit-text-stroke: 1.5px #fff;
+  transition: all 0.3s ease;
+  }
+.info a:hover {
+  text-decoration: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: whitesmoke;
+  -webkit-text-stroke: 1px whitesmoke;
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(2.05);
+}
+#body {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+#left {
+  margin-left: 20px;
+  background-color: rgba(255, 182, 193, 0.7);
+  height: 100%;
+  border-radius: 10px;
+  font-family: "Courier New", Courier, monospace;
+}
+#left h2{
+  text-align: center;
+}
+.category {
+  text-align: center;
+  color: #fff;
+  font-size: 25px;
+}
+hr {
+  border: none; 
+  width: 85%;      
+  height: 2px;        
+  background-color: white; 
+  margin-top: 10px;  
+}
+.listthing {
+  list-style: none;
+  text-align: left;
+  margin: 0px 0px 12px 0px;
+  padding-left: 10px;
+  font-size: 0.8em;
+  cursor: pointer;
+  
+}
+.listthing li:hover {
+  color: grey;
+}
+.listthing li {
+  line-height: 30px;
+  
+}
+#right {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ margin: 0 auto;
+ width: 500px;
+ color: #f47cb9;
+
+}
+#right img {
+width: 500px;
+height: 400px;
+border-radius: 18px;
+}
+#right h2{
+  text-align: center;
+}
+#right p {
+  width: 700px;
+  border: 2px solid rgba(255, 182, 193, 0.7);
+  font-family: 'Courier New', Courier, monospace;
+  padding: 15px;
+  font-size: 25px;
+  text-align: center;
+  border-radius: 15px;
+}
+
+#section-three{
+  height: 100vh;
+  background: linear-gradient(109deg,#f7b28d, #e7c8f9, #e7e1ae );
+  background-size: 300% 300%;
+  border-radius: 15px;
+  animation: gradientMove 10s ease infinite;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-size: 20px;
+}
+#section-three h2{
+  font-family: 'Abril Fatface', sans-serif;
+  font-size: 40px;
+}
+#contact p{
+  font-family: 'Abril Fatface', sans-serif;
+}
+#work li {
+  list-style: none;
+  line-height: 35px;
+  text-align: left;
+}
+#work p{
+  text-align: left;
 }

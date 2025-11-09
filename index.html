@@ -1,15 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hello World</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <h1>Hello <span>world</span>!</h1>
-    <p id="name"></p>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio | Rosie</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700&family=Poppins:wght@300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- PHẦN 1: Hello Section -->
+  <section class="hello">
+    <p id="date"></p>
+    <h1>Hi, I'm<br><span>Le Tran Hieu Ngan<br>Rosie</span></h1>
+    <p>A Moso Insurance Support based in HCM City</p>
+    <a href="#about" class="me-btn">ABOUT ME</a>
+  </section>
 
-    <script src="script.js"></script>
-  </body>
+  <!-- PHẦN 2: About Section -->
+  <section id="about" class="section-two">
+    <div id="header">
+      <div class="info">
+        <a href="#">Hello There</a>
+      </div>
+      <div class="info">
+        <a href="#work">My Work</a>
+        <a href="#contact">My Contact</a>
+      </div>
+    </div>
+
+    <div id="body">
+      <div id="left">
+        <h2>These Are My</h2>
+        <div class="category">
+          <hr>
+          <b>Hobby</b>
+          <ul class="listthing">
+            <li>Playing Badminton</li>
+            <li>Playing Piano</li>
+            <li>Going For A Walk</li>
+            <li>Traveling</li>
+            <li>Going Shopping</li>
+          </ul>
+        </div>
+        <div class="category">
+          <hr>
+          <b>Intention</b>
+          <ul class="listthing">
+            <li>Learning Japanese</li>
+            <li>Improving Chinese</li>
+            <li>Quiting The 9 To 6 Life</li>
+            <li>Becoming A Tutor</li>
+            <li>Going To Pilates</li>
+            <li>Cooking At Home More</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="right">
+        <img src="images/photo1.jpg" alt="photo" />
+        <h2>This is me when I was little</h2>
+        <p>"Life is not about waiting for the storm to pass, but about learning to dance in the rain. Every challenge we face is an opportunity to grow, to become stronger, and to discover the beauty in resilience" - From Vivian Greene</p>
+      </div>
+    </div>
+  </section>
+  <section id="section-three">
+    <div id="work">
+      <h2>My Work</h2>
+      <p>Currently, I've been working as a MOSO Insurance Support</p>
+      <p>Here are some detailed tasks that I have to do:</p>
+      <ul>
+        <li>Review mortgage loan applications to ensure completeness and accuracy.</li>
+        <li>Communicate with borrowers, loan officers, appraisers, and other relevant parties to gather any missing or additional information.</li>
+        <li>Analyze borrowers’ key financial information to assess eligibility and provide lending recommendations.</li>
+        <li>Prepare loan files and submit them to the underwriting department for approval.</li>
+        <li>Maintain accurate and up-to-date records of all loan transactions and communications.</li>
+        <li>Address borrowers’ inquiries or concerns promptly and professionally.</li>
+      </ul>
+      <p>Besides, I also teach English and Chinese (HSK 1 -2) with 1-1 online</p>
+      <p>That's all about me, if you want to know more information, please feel free to reach out to me at the information below</p>
+    </div>
+    <hr>
+    <div id="contact">
+      <h2>My Contact</h2>
+      <p>Email: letranhieungan1310@gmail.com</p>
+      <p>My Work Mail: rosie@mosoinsurance.com</p>
+      <p>Phone Number: 0789910213</p>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
 </html>

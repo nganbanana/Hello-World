@@ -1,1 +1,3 @@
-document.getElementById("name").textContent = "My name is Ngan";
+const datetoday=document.getElementById("date")
+const createdate=new Date();
+datetoday.textContent=createdate;
